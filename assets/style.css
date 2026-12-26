@@ -177,3 +177,14 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold2); outlin
   .tbl th { padding: 10px 12px 4px; border-bottom: 0; }
   .tbl td { padding: 8px 12px 14px; overflow-wrap: anywhere; }
 }
+
+#access-choice { padding: 10px 0; background: var(--bg2); border-bottom: 1px solid var(--line); font-size: 13px; }
+#access-choice .wrap { display: flex; gap: 8px 24px; align-items: center; justify-content: space-between; }
+#access-choice .wrap > div { display: flex; gap: 8px; }
+#access-choice button, #access-settings { cursor: pointer; font: inherit; background: transparent; color: var(--gold2); }
+#access-choice button { border: 1px solid var(--gold); min-height: 44px; border-radius: 8px; padding: 6px 12px; white-space: nowrap; }
+#access-choice button:hover { background: var(--card); }
+#access-settings { border: none; min-height: 44px; text-decoration: underline; }
+#access-settings:disabled { color: var(--muted); text-decoration: none; cursor: default; }
+#access-choice button:focus-visible, #access-settings:focus-visible { outline: 2px solid var(--gold2); outline-offset: 2px; }
+@media (max-width: 759px) { #access-choice .wrap { flex-direction: column; align-items: flex-start; } }
