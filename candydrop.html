@@ -56,6 +56,12 @@
     </nav>
   </div>
 </header>
+<aside id="access-choice" aria-label="アクセス解析の設定" hidden>
+  <div class="wrap">
+    <p>サイト改善のため、許可した場合のみ Google アナリティクスを利用します。Cookieを使い、閲覧ページ、参照元のサイト、電話ボタンのタップなどをGoogleに送信します。選択はページ下部で変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">詳細</a></p>
+    <div><button type="button" data-choice="no">許可しない</button><button type="button" data-choice="yes">許可する</button></div>
+  </div>
+</aside>
 
 <div class="wrap crumbs"><a href="index.html">トップ</a> › きゃんでぃーどろっぷ</div>
 
@@ -130,6 +136,7 @@
       <a href="candydrop.html">きゃんでぃーどろっぷ</a>
       <a href="chicchi.html">chicchi</a>
     </nav>
+    <button id="access-settings" type="button" hidden>アクセス解析の設定</button>
     <p>当ページは店舗の依頼に基づき掲載しています。最新情報は公式X・公式サイトをご確認ください。</p>
     <p class="age-note">⚠ 応募・勤務は18歳以上（高校生不可）に限ります。20歳未満の飲酒は法律で禁止されています。</p>
     <p style="margin-top:8px;">© 立川ナイトガイド</p>
@@ -142,5 +149,6 @@
 </div>
 
 <script src="assets/anim.js" defer></script>
+<script src="assets/analytics.js" defer></script>
 </body>
 </html>
